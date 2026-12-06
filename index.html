@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8f5">
+  <meta name="description" content="Ein ruhiger, freundlicher Ort zum Wachsen deiner täglichen Gewohnheiten.">
+  <title>TrackGrowing — Jeden Tag ein kleines Stück wachsen</title>
+  <script>if (window.location.hash === "#license") window.location.replace("lizenz.html");</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Direkt zum Hauptinhalt</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="main-navigation" aria-label="Hauptnavigation">
+      <button class="brand" type="button" data-page="dashboard" aria-label="TrackGrowing">
+        <span class="brand-mark" aria-hidden="true">t<span>g</span></span>
+        <span class="brand-name">TrackGrowing<span class="brand-dot" aria-hidden="true">.</span></span>
+      </button>
+      <div class="nav-caption">MENÜ</div>
+      <nav class="primary-nav">
+        <button class="nav-item active" data-page="dashboard"><span class="nav-icon">⌂</span>Übersicht</button>
+        <button class="nav-item" data-page="habits"><span class="nav-icon">◉</span>Meine Gewohnheiten</button>
+        <button class="nav-item" data-page="calendar"><span class="nav-icon">▦</span>Kalender</button>
+        <button class="nav-item" data-page="statistics"><span class="nav-icon">↗</span>Statistiken</button>
+        <button class="nav-item" data-page="challenges"><span class="nav-icon">✳</span>Challenges <span class="premium-mini">PRO</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-plant" aria-hidden="true"><span>✿</span><i></i><b></b></div>
+        <p>Kleine Fortschritte<br>sammeln sich.</p>
+        <button class="nav-item" data-page="settings"><span class="nav-icon">⚙</span>Einstellungen</button>
+      </div>
+      <div class="sidebar-footer">Für deine besseren Tage <span>♥</span></div>
+    </aside>
+
+    <main class="main-area" id="main-content" tabindex="-1">
+      <header class="topbar">
+        <button class="mobile-brand" data-page="dashboard" aria-label="TrackGrowing"><span class="brand-mark" aria-hidden="true">t<span>g</span></span> TrackGrowing<span class="brand-dot" aria-hidden="true">.</span></button>
+        <div class="topbar-spacer"></div>
+        <div class="today-chip"><span class="today-dot"></span><span id="top-date"></span></div>
+        <button class="top-add-btn" data-action="add-habit"><span aria-hidden="true">＋</span> Gewohnheit hinzufügen</button>
+        <button class="mobile-menu" type="button" aria-label="Navigation ein- oder ausblenden" aria-controls="main-navigation" aria-expanded="false">☰</button>
+      </header>
+      <div id="view-root" class="view-root" aria-live="polite"></div>
+      <footer class="app-footer">
+        <a href="accessibility.html">Barrierefreiheitserklärung</a>
+        <a href="ueber-uns.html">Über uns</a>
+        <a href="urheberrecht.html">Urheberrecht</a>
+        <a href="lizenz.html">Lizenz</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="kontakt.html">Kontakt</a>
+        <a href="impressum.html">Impressum</a>
+      </footer>
+      <footer class="mobile-footer">
+        Kleine Fortschritte sammeln sich. <span aria-hidden="true">♥</span>
+        <a href="accessibility.html">Barrierefreiheitserklärung</a>
+        <a href="ueber-uns.html">Über uns</a>
+        <a href="urheberrecht.html">Urheberrecht</a>
+        <a href="lizenz.html">Lizenz</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="kontakt.html">Kontakt</a>
+        <a href="impressum.html">Impressum</a>
+      </footer>
+    </main>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
